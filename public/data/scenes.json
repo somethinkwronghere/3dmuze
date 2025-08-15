@@ -1,0 +1,343 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2024-01-15T10:00:00Z",
+  "scenes": [
+    {
+      "id": "entrance-hall",
+      "name": {
+        "tr": "Giriş Holü",
+        "en": "Entrance Hall"
+      },
+      "modelUrl": "/models/scenes/entrance-hall.glb",
+      "lightingConfig": {
+        "ambientLight": {
+          "color": "#404040",
+          "intensity": 0.4
+        },
+        "directionalLight": {
+          "color": "#ffffff",
+          "intensity": 1.0,
+          "position": { "x": 10, "y": 10, "z": 5 },
+          "castShadow": true
+        },
+        "hdriEnvironment": "/hdri/museum-interior.hdr"
+      },
+      "artifacts": [],
+      "navigationPoints": [
+        {
+          "id": "entrance-center",
+          "position": { "x": 0, "y": 0, "z": 0 },
+          "lookAt": { "x": 0, "y": 0, "z": -5 },
+          "name": {
+            "tr": "Giriş Merkezi",
+            "en": "Entrance Center"
+          },
+          "accessible": true
+        },
+        {
+          "id": "to-classical-hall",
+          "position": { "x": -5, "y": 0, "z": -8 },
+          "lookAt": { "x": -10, "y": 0, "z": -8 },
+          "name": {
+            "tr": "Klasik Salona",
+            "en": "To Classical Hall"
+          },
+          "accessible": true
+        }
+      ],
+      "ambientAudio": "/audio/ambient/entrance-hall.mp3"
+    },
+    {
+      "id": "classical-hall",
+      "name": {
+        "tr": "Klasik Dönem Salonu",
+        "en": "Classical Period Hall"
+      },
+      "modelUrl": "/models/scenes/classical-hall.glb",
+      "lightingConfig": {
+        "ambientLight": {
+          "color": "#505050",
+          "intensity": 0.3
+        },
+        "directionalLight": {
+          "color": "#fff8dc",
+          "intensity": 0.8,
+          "position": { "x": 8, "y": 12, "z": 3 },
+          "castShadow": true
+        }
+      },
+      "artifacts": ["artifact-001", "artifact-011", "artifact-016"],
+      "navigationPoints": [
+        {
+          "id": "classical-center",
+          "position": { "x": 0, "y": 0, "z": 0 },
+          "lookAt": { "x": 2.5, "y": 1.2, "z": -3.0 },
+          "name": {
+            "tr": "Salon Merkezi",
+            "en": "Hall Center"
+          },
+          "accessible": true
+        },
+        {
+          "id": "near-vase",
+          "position": { "x": 1.0, "y": 0, "z": -1.5 },
+          "lookAt": { "x": 2.5, "y": 1.2, "z": -3.0 },
+          "name": {
+            "tr": "Vazo Yakını",
+            "en": "Near Vase"
+          },
+          "accessible": true
+        }
+      ],
+      "ambientAudio": "/audio/ambient/classical-hall.mp3"
+    },
+    {
+      "id": "roman-hall",
+      "name": {
+        "tr": "Roma Dönemi Salonu",
+        "en": "Roman Period Hall"
+      },
+      "modelUrl": "/models/scenes/roman-hall.glb",
+      "lightingConfig": {
+        "ambientLight": {
+          "color": "#484848",
+          "intensity": 0.35
+        },
+        "directionalLight": {
+          "color": "#fffaf0",
+          "intensity": 0.9,
+          "position": { "x": -8, "y": 15, "z": 5 },
+          "castShadow": true
+        }
+      },
+      "artifacts": ["artifact-002", "artifact-014"],
+      "navigationPoints": [
+        {
+          "id": "roman-center",
+          "position": { "x": 0, "y": 0, "z": 0 },
+          "lookAt": { "x": -1.5, "y": 1.0, "z": 2.0 },
+          "name": {
+            "tr": "Salon Merkezi",
+            "en": "Hall Center"
+          },
+          "accessible": true
+        },
+        {
+          "id": "near-sculpture",
+          "position": { "x": -3.0, "y": 0, "z": 1.0 },
+          "lookAt": { "x": -1.5, "y": 1.0, "z": 2.0 },
+          "name": {
+            "tr": "Heykel Yakını",
+            "en": "Near Sculpture"
+          },
+          "accessible": true
+        }
+      ],
+      "ambientAudio": "/audio/ambient/roman-hall.mp3"
+    },
+    {
+      "id": "byzantine-hall",
+      "name": {
+        "tr": "Bizans Dönemi Salonu",
+        "en": "Byzantine Period Hall"
+      },
+      "modelUrl": "/models/scenes/byzantine-hall.glb",
+      "lightingConfig": {
+        "ambientLight": {
+          "color": "#404040",
+          "intensity": 0.3
+        },
+        "directionalLight": {
+          "color": "#ffd700",
+          "intensity": 0.7,
+          "position": { "x": 5, "y": 12, "z": -3 },
+          "castShadow": true
+        }
+      },
+      "artifacts": ["artifact-003", "artifact-015", "artifact-019"],
+      "navigationPoints": [
+        {
+          "id": "byzantine-center",
+          "position": { "x": 0, "y": 0, "z": 0 },
+          "lookAt": { "x": 0.0, "y": 1.5, "z": -4.0 },
+          "name": {
+            "tr": "Salon Merkezi",
+            "en": "Hall Center"
+          },
+          "accessible": true
+        }
+      ],
+      "ambientAudio": "/audio/ambient/byzantine-hall.mp3"
+    },
+    {
+      "id": "ancient-hall",
+      "name": {
+        "tr": "Antik Uygarlıklar Salonu",
+        "en": "Ancient Civilizations Hall"
+      },
+      "modelUrl": "/models/scenes/ancient-hall.glb",
+      "lightingConfig": {
+        "ambientLight": {
+          "color": "#3a3a3a",
+          "intensity": 0.4
+        },
+        "directionalLight": {
+          "color": "#fff5e6",
+          "intensity": 0.9,
+          "position": { "x": -5, "y": 15, "z": 8 },
+          "castShadow": true
+        }
+      },
+      "artifacts": ["artifact-004", "artifact-008", "artifact-009", "artifact-010", "artifact-017", "artifact-018"],
+      "navigationPoints": [
+        {
+          "id": "ancient-center",
+          "position": { "x": 0, "y": 0, "z": 0 },
+          "lookAt": { "x": -3.0, "y": 0.8, "z": 1.0 },
+          "name": {
+            "tr": "Salon Merkezi",
+            "en": "Hall Center"
+          },
+          "accessible": true
+        }
+      ],
+      "ambientAudio": "/audio/ambient/ancient-hall.mp3"
+    },
+    {
+      "id": "ottoman-hall",
+      "name": {
+        "tr": "Osmanlı Dönemi Salonu",
+        "en": "Ottoman Period Hall"
+      },
+      "modelUrl": "/models/scenes/ottoman-hall.glb",
+      "lightingConfig": {
+        "ambientLight": {
+          "color": "#4a3c2a",
+          "intensity": 0.35
+        },
+        "directionalLight": {
+          "color": "#ffebcd",
+          "intensity": 0.8,
+          "position": { "x": 8, "y": 10, "z": -5 },
+          "castShadow": true
+        }
+      },
+      "artifacts": ["artifact-005"],
+      "navigationPoints": [
+        {
+          "id": "ottoman-center",
+          "position": { "x": 0, "y": 0, "z": 0 },
+          "lookAt": { "x": 1.5, "y": 0.7, "z": -2.0 },
+          "name": {
+            "tr": "Salon Merkezi",
+            "en": "Hall Center"
+          },
+          "accessible": true
+        }
+      ],
+      "ambientAudio": "/audio/ambient/ottoman-hall.mp3"
+    },
+    {
+      "id": "islamic-hall",
+      "name": {
+        "tr": "İslam Sanatı Salonu",
+        "en": "Islamic Art Hall"
+      },
+      "modelUrl": "/models/scenes/islamic-hall.glb",
+      "lightingConfig": {
+        "ambientLight": {
+          "color": "#2a4a4a",
+          "intensity": 0.3
+        },
+        "directionalLight": {
+          "color": "#e6f3ff",
+          "intensity": 0.8,
+          "position": { "x": -8, "y": 12, "z": 3 },
+          "castShadow": true
+        }
+      },
+      "artifacts": ["artifact-006"],
+      "navigationPoints": [
+        {
+          "id": "islamic-center",
+          "position": { "x": 0, "y": 0, "z": 0 },
+          "lookAt": { "x": -2.0, "y": 1.3, "z": -1.5 },
+          "name": {
+            "tr": "Salon Merkezi",
+            "en": "Hall Center"
+          },
+          "accessible": true
+        }
+      ],
+      "ambientAudio": "/audio/ambient/islamic-hall.mp3"
+    },
+    {
+      "id": "prehistoric-hall",
+      "name": {
+        "tr": "Tarih Öncesi Salonu",
+        "en": "Prehistoric Hall"
+      },
+      "modelUrl": "/models/scenes/prehistoric-hall.glb",
+      "lightingConfig": {
+        "ambientLight": {
+          "color": "#3a2a1a",
+          "intensity": 0.4
+        },
+        "directionalLight": {
+          "color": "#fff8dc",
+          "intensity": 0.7,
+          "position": { "x": 10, "y": 8, "z": 5 },
+          "castShadow": true
+        }
+      },
+      "artifacts": ["artifact-007", "artifact-013"],
+      "navigationPoints": [
+        {
+          "id": "prehistoric-center",
+          "position": { "x": 0, "y": 0, "z": 0 },
+          "lookAt": { "x": 0.5, "y": 1.0, "z": 2.5 },
+          "name": {
+            "tr": "Salon Merkezi",
+            "en": "Hall Center"
+          },
+          "accessible": true
+        }
+      ],
+      "ambientAudio": "/audio/ambient/prehistoric-hall.mp3"
+    },
+    {
+      "id": "ethnographic-hall",
+      "name": {
+        "tr": "Etnografya Salonu",
+        "en": "Ethnographic Hall"
+      },
+      "modelUrl": "/models/scenes/ethnographic-hall.glb",
+      "lightingConfig": {
+        "ambientLight": {
+          "color": "#4a3a2a",
+          "intensity": 0.35
+        },
+        "directionalLight": {
+          "color": "#fffaf0",
+          "intensity": 0.8,
+          "position": { "x": -5, "y": 10, "z": -8 },
+          "castShadow": true
+        }
+      },
+      "artifacts": ["artifact-012", "artifact-020"],
+      "navigationPoints": [
+        {
+          "id": "ethnographic-center",
+          "position": { "x": 0, "y": 0, "z": 0 },
+          "lookAt": { "x": 3.5, "y": 1.0, "z": 0.0 },
+          "name": {
+            "tr": "Salon Merkezi",
+            "en": "Hall Center"
+          },
+          "accessible": true
+        }
+      ],
+      "ambientAudio": "/audio/ambient/ethnographic-hall.mp3"
+    }
+  ]
+}

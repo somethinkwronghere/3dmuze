@@ -1,0 +1,6 @@
+# Placeholder for ambient audio files
+# In a real implementation, this directory would contain:
+# - entrance-hall.mp3 (ambient sounds for entrance)
+# - classical-hall.mp3 (ambient sounds for classical hall)
+# - roman-hall.mp3 (ambient sounds for roman hall)
+# - Additional ambient audio for each scene

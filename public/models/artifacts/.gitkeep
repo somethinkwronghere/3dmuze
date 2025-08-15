@@ -1,0 +1,12 @@
+# Placeholder for 3D model files
+# In a real implementation, this directory would contain:
+# - artifact-001.glb (Ancient Vase 3D model)
+# - artifact-002.glb (Roman Sculpture 3D model)
+# - artifact-003.glb (Byzantine Mosaic 3D model)
+# - ... (up to artifact-015.glb)
+# 
+# All models should be:
+# - Optimized for web (under 150k triangles for regular artifacts, 300k for hero pieces)
+# - Use PBR materials
+# - Compressed with Draco when possible
+# - Exported from Blender in .glb format

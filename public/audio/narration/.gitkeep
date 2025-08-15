@@ -1,0 +1,11 @@
+# Placeholder for audio narration files
+# In a real implementation, this directory would contain:
+# Turkish narrations:
+# - artifact-001-tr.mp3
+# - artifact-003-tr.mp3
+# - artifact-015-tr.mp3
+# 
+# English narrations:
+# - artifact-001-en.mp3
+# - artifact-003-en.mp3
+# - artifact-015-en.mp3

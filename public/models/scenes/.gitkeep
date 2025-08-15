@@ -1,0 +1,17 @@
+# Placeholder for scene 3D model files
+# In a real implementation, this directory would contain:
+# - entrance-hall.glb (Entrance hall 3D environment)
+# - classical-hall.glb (Classical period hall 3D environment)
+# - roman-hall.glb (Roman period hall 3D environment)
+# - byzantine-hall.glb (Byzantine hall 3D environment)
+# - ancient-hall.glb (Ancient civilizations hall 3D environment)
+# - ottoman-hall.glb (Ottoman period hall 3D environment)
+# - islamic-hall.glb (Islamic art hall 3D environment)
+# - prehistoric-hall.glb (Prehistoric hall 3D environment)
+# - ethnographic-hall.glb (Ethnographic hall 3D environment)
+# 
+# All scene models should be:
+# - Optimized for web performance
+# - Include proper lighting setup
+# - Have collision geometry for navigation
+# - Exported from Blender in .glb format
